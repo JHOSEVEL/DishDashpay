@@ -1,0 +1,7 @@
+{
+  "name": "DISHDASH - Agilidade Gastronômica",
+  "description": "Sistema ultra-rápido de gestão de pedidos e pagamentos via QR Code.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
